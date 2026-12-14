@@ -1,4 +1,4 @@
-import JobCard from "./jobCard.jsx";
+import JobCard from "./JobCard.jsx";
 import { BriefcaseBusiness } from "lucide-react";
 
 export default function JobList({
