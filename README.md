@@ -448,6 +448,15 @@ This is a local demonstration project, not a production multi-user service.
 - Reminder notifications, advanced analytics and CSV export are potential enhancements.
 - Date presentation is intentionally IST-focused rather than user-configurable.
 
-## 14. Conclusion
+## 14. Live Deployment
+
+- **Live Application:** [JobTrack](https://job-application-tracker-three-beige.vercel.app)
+- **Backend API:** [REST API](https://job-track-backend-nine.vercel.app/api/jobs)
+
+Both frontend and backend are deployed on Vercel, with MongoDB Atlas as the cloud database.
+
+Production testing has been completed, including CRUD operations, search, filtering, data persistence and responsive design.
+
+## 15. Conclusion
 
 JobTrack demonstrates end-to-end MERN development: designing a practical workflow, implementing a REST API, persisting records in MongoDB, creating a responsive React interface and validating behavior through manual testing. The project also demonstrates responsible AI-assisted development through CodeZero, independent review, targeted corrections and verification of results.
